@@ -1,18 +1,35 @@
 ---
-const { name, class: className } = Astro.props;
+interface Props {
+  name: string;
+  href?: string;
+  class?: string;
+}
+
+const { name, href, class: className } = Astro.props;
+const isExternal = href?.startsWith("http") ?? false;
+const Tag = href ? "a" : "span";
 ---
 
-<button class={className}>{ name }</button>
+<Tag
+  href={href}
+  class:list={["btn", className]}
+  {...(isExternal && { target: "_blank", rel: "noopener noreferrer" })}
+>
+  {name}
+</Tag>
 
 <style is:global>
-    button {
+    .btn {
+        display: inline-block;
         padding: 0.6rem 1.2rem;
         font-family: var(--cascadia);
         border-radius: 0.3rem;
         border: none;
+        text-decoration: none;
+        cursor: pointer;
         transition: transform 0.2s ease;
     }
-    
+
     .btn-project {
         color: var(--bg-color);
         background-color: var(--text-primary);
@@ -25,7 +42,7 @@ const { name, class: className } = Astro.props;
         border: 1px solid var(--border);
     }
 
-    button:hover {
+    .btn:hover {
         transform: translateX(4px);
     }
 </style>

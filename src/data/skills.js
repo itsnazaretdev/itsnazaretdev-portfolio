@@ -5,15 +5,23 @@ export const skills = [
       "Interfaces de usuario",
       "Diseño responsivo",
       "Accesibilidad",
+      "HTML semántico",
       "Integración de APIs",
     ],
   },
   {
-    category: "Calidad",
+    category: "SEO",
     items: [
-      "Optimización",
-      "Código limpio",
-      "Buenas prácticas",
+      "SEO on-page",
+      "Investigación de palabras clave",
+      "Análisis con Search Console",
+    ],
+  },
+  {
+    category: "Sistemas",
+    items: [
+      "Administración de servidores Linux",
+      "Contenedores con Docker",
     ],
   },
   {

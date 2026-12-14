@@ -74,6 +74,42 @@
 --pill-css-bg: #e8eeff;
 --pill-css-text: #264de4;
 
+--pill-wordpress-bg: #e5f1f7;
+--pill-wordpress-text: #1b5f82;
+
+--pill-seo-bg: #fff4dc;
+--pill-seo-text: #9a5a00;
+
+--pill-rankmath-bg: #fbe8fb;
+--pill-rankmath-text: #96189a;
+
+--pill-searchconsole-bg: #e8f0fe;
+--pill-searchconsole-text: #1a5fc8;
+
+--pill-html-bg: #fdebe6;
+--pill-html-text: #b9361a;
+
+--pill-typescript-bg: #e6f0fb;
+--pill-typescript-text: #235a9c;
+
+--pill-bash-bg: #eceef1;
+--pill-bash-text: #3b4351;
+
+--pill-nodejs-bg: #e9f6e6;
+--pill-nodejs-text: #2b7a2b;
+
+--pill-ejs-bg: #f2f7dc;
+--pill-ejs-text: #5e7415;
+
+--pill-docker-bg: #e3f3fd;
+--pill-docker-text: #0f6bb0;
+
+--pill-linux-bg: #fff8d6;
+--pill-linux-text: #7a6200;
+
+--pill-apache-bg: #fde8e9;
+--pill-apache-text: #b01b22;
+
   /* Background */
 --bg-color: #ffffff;
   /* legacy aliases used by layout and other files */
@@ -155,6 +191,42 @@
 
 --pill-css-bg: #1a2a5e;
 --pill-css-text: #8fa8ff;
+
+--pill-wordpress-bg: #12303f;
+--pill-wordpress-text: #7cc4e6;
+
+--pill-seo-bg: #45330f;
+--pill-seo-text: #fbc96b;
+
+--pill-rankmath-bg: #3f1740;
+--pill-rankmath-text: #f0a4f1;
+
+--pill-searchconsole-bg: #172b4f;
+--pill-searchconsole-text: #8ab4f8;
+
+--pill-html-bg: #4a1e14;
+--pill-html-text: #f59a7f;
+
+--pill-typescript-bg: #16304f;
+--pill-typescript-text: #7fb2ec;
+
+--pill-bash-bg: #262b33;
+--pill-bash-text: #c3cad5;
+
+--pill-nodejs-bg: #1b3a1b;
+--pill-nodejs-text: #86d886;
+
+--pill-ejs-bg: #33391a;
+--pill-ejs-text: #cde27a;
+
+--pill-docker-bg: #102f47;
+--pill-docker-text: #7cc7f8;
+
+--pill-linux-bg: #3d3510;
+--pill-linux-text: #f5d94a;
+
+--pill-apache-bg: #4a1518;
+--pill-apache-text: #f28b8f;
 
   /* Background */
  --bg-color: #111c2d; /* Fondo oscuro (Zinc-950) */

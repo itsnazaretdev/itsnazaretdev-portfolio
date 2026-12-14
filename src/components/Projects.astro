@@ -8,7 +8,7 @@ import CardProject from './CardProject.astro';
 
   <ol class="cards">
     {projects.map((p, index) => (
-      <CardProject {...p} style={`--card-index: ${index};`} />
+      <CardProject {...p} number={index + 1} style={`--card-index: ${index};`} />
     ))}
   </ol>
 </section>

@@ -1,22 +1,18 @@
 export const stack = [
-  { 
-    category: "Lenguajes", 
-    items: [
-      "Java", 
-      "JavaScript", 
-      "SQL"] 
+  {
+    category: "Lenguajes",
+    items: ["HTML", "CSS", "JavaScript", "TypeScript", "Java", "SQL", "Bash"],
   },
-  { 
-    category: "Frameworks & librerías", 
-    items: [
-      "Swing", 
-      "Astro", 
-      "Api rest"] 
+  {
+    category: "Frameworks & librerías",
+    items: ["Astro", "Node.js", "EJS", "Swing"],
   },
-  { 
-    category: "Herramientas", 
-    items: [
-      "Git", 
-      "PostgreSQL"] 
+  {
+    category: "Bases de datos",
+    items: ["PostgreSQL", "MariaDB"],
+  },
+  {
+    category: "Herramientas",
+    items: ["Git", "Docker", "Linux", "Apache", "WordPress"],
   },
 ];

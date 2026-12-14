@@ -9,11 +9,11 @@ interface Props {
   listItems: string[];
   img: ImageMetadata;
   pills: string[];
-  urlRepo: string;
+  links: { label: string; url: string }[];
   style?: string;
 }
 
-const { number, title, description, listItems = [], img, pills = [], urlRepo, style } = Astro.props;
+const { number, title, description, listItems = [], img, pills = [], links = [], style } = Astro.props;
 ---
 
 <li class="card" style={style}>
@@ -36,7 +36,11 @@ const { number, title, description, listItems = [], img, pills = [], urlRepo, st
                 {pills.map((pill) => <li class="li-pill"><Pill name={pill} /></li>)}
             </ul>
 
-            <a href={urlRepo} target="_blank" rel="noopener noreferrer"><Button name="Repositorio ->" class="btn-project"/></a>
+            <div class="links">
+                {links.map((link) => (
+                    <Button name={link.label} href={link.url} class="btn-project" />
+                ))}
+            </div>
         </div>
     </article>
 </li>
@@ -110,6 +114,12 @@ const { number, title, description, listItems = [], img, pills = [], urlRepo, st
         flex-wrap: wrap;
         gap: .3rem;
     }
+
+     .links {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+     }
 
     @media (max-width: 1300px) {
         article {
